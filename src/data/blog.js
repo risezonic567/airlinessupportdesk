@@ -39277,9 +39277,7 @@ USA: <a href="tel:+1-8886961528" class="text-blue-600 underline">+1-8886961528</
     id: 195,
 
     slug: "assistenza-clienti-volotea-tutti-i-numeri-utili-in-italia",
-    canonical: "https://airlinessupport-desk.com/blog/assistenza-clienti-volotea-
-    
-    tutti-i-numeri-utili-in-italia",
+    canonical: "https://airlinessupport-desk.com/blog/assistenza-clienti-volotea-tutti-i-numeri-utili-in-italia",
     title: "Assistenza Clienti Volotea – Tutti i Numeri Utili in Italia",
     metatitle: "Assistenza Clienti Volotea Italia: Numeri di Telefono e Contatti",
     metadescription: "Scopri come contattare l'assistenza clienti Volotea in Italia. Consulta i numeri di telefono, le informazioni su prenotazioni, rimborsi, cancellazioni e bagagli. ",
